@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+dist-android/
+dist-verify/
+apps/mobile/android/
+build/
+.next/
+out/
+.expo/
+.turbo/
+*.tsbuildinfo
+
+# Packaged archives
+*.zip
+
+# Logs & test artifacts
+*.log
+coverage/
+playwright-report/
+test-results/
+
+# Environment & Secrets (NEVER commit real secrets or service accounts)
+.env
+.env.local
+.env.*.local
+serviceAccountKey.json
+*firebase-adminsdk*.json
+google-services.json
+GoogleService-Info.plist
+*.keystore
+*.jks
+*.p8
+*.p12
+
+# Firebase emulator cache
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# Large generated synthetic research datasets (keep curated demo fixtures committed)
+datasets/synthetic/*.jsonl
+datasets/synthetic/full-5000-*.json
+
+# OS
+.DS_Store
+Thumbs.db

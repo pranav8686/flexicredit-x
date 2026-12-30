@@ -1,0 +1,19 @@
+{
+  "label": "Synthetic benchmark results under documented simulation assumptions.",
+  "generatedAt": "2026-12-30T05:46:44.723Z",
+  "seed": 202612,
+  "evaluatedProfiles": 200,
+  "feasiblePlanCoveragePct": 32,
+  "baselineMeanShortfallDays": 44.87,
+  "flexiMeanShortfallDays": 18.08,
+  "baselineMedianShortfallDays": 47,
+  "flexiMedianShortfallDays": 2,
+  "baselineMeanBufferBreachDays": 65.22,
+  "flexiMeanBufferBreachDays": 36.77,
+  "baselineMeanInstallmentPaise": 884189,
+  "flexiMeanInstallmentPaise": 59218,
+  "meanAssessmentComputeMs": 8.225,
+  "monteCarlo1000PathsMs": 82,
+  "fairnessInvariancePassRatePct": 100,
+  "totalRuntimeMs": 5015
+}

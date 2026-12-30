@@ -1,0 +1,22 @@
+{
+  "name": "@flexicredit/functions",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@flexicredit/ai-contracts": "workspace:*",
+    "@flexicredit/financial-engine": "workspace:*",
+    "@flexicredit/shared-types": "workspace:*",
+    "@flexicredit/validation": "workspace:*",
+    "firebase-admin": "^13.0.1",
+    "firebase-functions": "^6.1.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  }
+}

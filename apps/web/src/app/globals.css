@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --fc-primary: #0D3B2E;
+  --fc-primary-hover: #082920;
+  --fc-accent: #059669;
+  --fc-sand: #A7F3D0;
+  --fc-bg: #F6F8F7;
+  --fc-surface: #FFFFFF;
+  --fc-surface-muted: #EAF3EF;
+  --fc-ink: #0F172A;
+  --fc-muted: #52635D;
+  --fc-border: #DCE5E1;
+  --fc-border-strong: #B8CAC3;
+  --fc-on-primary: #FFFFFF;
+  --fc-semantic-ok-text: #1F6445;
+  --fc-semantic-ok-bg: #E9F4EE;
+  --fc-semantic-warn-text: #8C5900;
+  --fc-semantic-warn-bg: #FDF3DF;
+  --fc-semantic-stress-text: #9B3434;
+  --fc-semantic-stress-bg: #FCEBEB;
+}
+
+html,
+body {
+  background-color: var(--fc-bg);
+  color: var(--fc-ink);
+  overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    color 220ms cubic-bezier(0.22, 1, 0.36, 1);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-heading), var(--font-devanagari), system-ui, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.fc-card {
+  background-color: var(--fc-surface);
+  border: 1px solid var(--fc-border);
+  border-radius: 16px;
+  box-shadow: 0 1px 2px rgba(48, 37, 31, 0.05), 0 6px 20px rgba(48, 37, 31, 0.04);
+  transition: background-color 200ms ease, border-color 200ms ease, transform 160ms ease;
+}
+
+.fc-card-subtle {
+  background-color: var(--fc-surface-muted);
+  border: 1px solid var(--fc-border);
+  border-radius: 12px;
+  transition: background-color 200ms ease, border-color 200ms ease;
+}
+
+.fc-pressable {
+  transition: transform 150ms cubic-bezier(0.22, 1, 0.36, 1), opacity 150ms ease;
+}
+
+.fc-pressable:active {
+  transform: scale(0.985);
+}
+
+/* Automatic dark mode surface and contrast adaptation across themes */
+html[data-fc-mode="dark"] .bg-white {
+  background-color: var(--fc-surface) !important;
+  color: var(--fc-ink);
+}
+
+html[data-fc-mode="dark"] .bg-white\/95 {
+  background-color: var(--fc-surface) !important;
+  color: var(--fc-ink);
+}
+
+html[data-fc-mode="dark"] .bg-forest.text-white,
+html[data-fc-mode="dark"] .bg-forest {
+  color: var(--fc-on-primary);
+}
+
+html[data-fc-mode="dark"] input,
+html[data-fc-mode="dark"] select,
+html[data-fc-mode="dark"] textarea {
+  background-color: var(--fc-surface-muted);
+  color: var(--fc-ink);
+  border-color: var(--fc-border);
+}
+
+.min-touch {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+*:focus-visible {
+  outline: 2px solid var(--fc-accent);
+  outline-offset: 2px;
+}
+
+html[data-fc-low-perf="true"] *,
+html[data-fc-low-perf="true"] *::before,
+html[data-fc-low-perf="true"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background-color: #FFFFFF;
+  }
+}

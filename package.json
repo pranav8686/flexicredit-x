@@ -1,0 +1,30 @@
+{
+  "name": "flexicredit-x",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FlexiCredit X — Income-Volatility-Aware Credit Affordability and Repayment Stress Assessment System (FZ-4 Financial Inclusion)",
+  "packageManager": "pnpm@9.15.4",
+  "engines": {
+    "node": ">=20.11.0",
+    "pnpm": ">=9.0.0"
+  },
+  "scripts": {
+    "dev:web": "pnpm --filter @flexicredit/web dev",
+    "dev:mobile": "pnpm --filter @flexicredit/mobile start",
+    "build:packages": "pnpm -r --filter \"./packages/*\" build",
+    "build:web": "pnpm --filter @flexicredit/web build",
+    "build:functions": "pnpm --filter @flexicredit/functions build",
+    "lint": "pnpm -r --if-present lint",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "test": "pnpm -r --filter \"./packages/*\" --if-present test",
+    "test:security": "vitest run tests/security",
+    "test:integration": "vitest run tests/integration",
+    "datasets:generate": "tsx scripts/generate-datasets.ts",
+    "benchmarks:run": "tsx scripts/run-benchmarks.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
+    "vitest": "^2.1.8"
+  }
+}

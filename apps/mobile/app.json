@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "FlexiCredit",
+    "slug": "flexicredit-x",
+    "version": "4.0.0",
+    "orientation": "portrait",
+    "scheme": "flexicredit",
+    "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "backgroundColor": "#30251F",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.flexicredit.app"
+    },
+    "android": {
+      "package": "com.flexicredit.app",
+      "versionCode": 4,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#30251F"
+      },
+      "permissions": [
+        "USE_BIOMETRIC",
+        "USE_FINGERPRINT",
+        "INTERNET"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Allow FlexiCredit to unlock your local session with biometrics."
+        }
+      ],
+      "./plugins/withFlexiAndroidWidget"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

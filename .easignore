@@ -1,0 +1,31 @@
+# Dependencies (EAS installs remotely)
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+dist-android/
+apps/mobile/android/
+build/
+.next/
+out/
+.expo/
+.turbo/
+*.tsbuildinfo
+
+# Logs & test artifacts
+*.log
+coverage/
+playwright-report/
+test-results/
+
+# Private secrets (NEVER upload)
+serviceAccountKey.json
+*firebase-adminsdk*.json
+*.keystore
+*.jks
+*.p8
+*.p12
+.firebase/
+datasets/synthetic/*.jsonl
+datasets/synthetic/full-5000-*.json

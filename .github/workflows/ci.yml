@@ -1,0 +1,46 @@
+name: FlexiCredit X CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9.15.4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "pnpm"
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile || pnpm install
+
+      - name: Build workspace packages
+        run: pnpm build:packages
+
+      - name: Typecheck packages and apps
+        run: pnpm typecheck
+
+      - name: Run deterministic unit & fairness tests
+        run: pnpm test
+
+      - name: Run integration & security rule verification tests
+        run: pnpm test:integration && pnpm test:security
+
+      - name: Build Next.js web application
+        run: pnpm build:web
+
+      - name: Run synthetic benchmark script
+        run: pnpm benchmarks:run
