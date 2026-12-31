@@ -1,7 +1,7 @@
 # FlexiCredit X — Income-Volatility-Aware Credit Affordability & Repayment Stress Assessment System
 
 **Live Web App & PWA:** https://flexicredit-x.web.app  
-**Demo Presentation Video:** [flexicredit-x-demo.mp4](./flexicredit-x-demo.mp4) (`4m 56s` presenter PiP + voiceover walkthrough)  
+**Demo Presentation Video (YouTube):** https://youtu.be/HAioF87Sdao (`4m 56s` presenter PiP + voiceover · [MP4 Download](./flexicredit-x-demo.mp4))  
 **Final Project Doc (Simple English):** [FINAL_PROJECT_DOC.md](./FINAL_PROJECT_DOC.md) · [Download PDF](./flexicredit-x-final-project-doc.pdf)  
 **Problem Statement:** FZ-4 — Financial Inclusion  
 **Tagline:** *Financial freedom starts with clarity.* · *Credit designed around the way you actually earn.*

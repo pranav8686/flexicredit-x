@@ -4,7 +4,7 @@
 **Project Title:** FlexiCredit X — Income-Volatility-Aware Credit Affordability & Repayment Stress Assessment System  
 **Tagline:** *Credit designed around the way you actually earn.*  
 **Live Web App & PWA:** https://flexicredit-x.web.app  
-**Demo Presentation Video (4m 56s):** https://github.com/pranav8686/flexicredit-x/raw/main/flexicredit-x-demo.mp4  
+**Demo Presentation Video (4m 56s):** https://youtu.be/HAioF87Sdao ([MP4 Download](https://github.com/pranav8686/flexicredit-x/raw/main/flexicredit-x-demo.mp4))  
 **GitHub Repository:** https://github.com/pranav8686/flexicredit-x  
 
 > **Important Simulation Notice:** FlexiCredit X is a simulated financial planning and affordability assessment platform built with synthetic (sample) financial data. It is **not** a real bank, loan app, credit bureau, or regulated Account Aggregator, and does not issue real loans or guaranteed approvals.
